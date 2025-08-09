@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Grid Layout</title>
+  <style>
+    .box {
+      border: 1px solid #000;
+      padding: 10px;
+      margin: 5px;
+      text-align: center;
+      background-color: bisque;
+    }
+    .row {
+      display: flex;
+      
+    }
+    .column {
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">Navbar</div>
+
+
+  <div class="row">
+    <div class="box column">Sidebar
+    <ul>
+    <li>Home</li>
+    <li>About</li>
+    <li>Contact</li>
+    </ul>
+    </div>
+    <div class="box column">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, aliquam!</p>
+    <img src="google_play_badge.png" alt="">
+    <p>* Rs.99,999/-</p>
+</div>
+    <div class="box column">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, aliquam!<p>
+   <img src="app_store_badge.png" alt="">
+     <p>* Rs.99,999/-</p>
+    
+    </div>
+  </div>
+
+    <div class="row">
+    <div class="box column">Hello</div>
+
+    <div class="column">
+      <div class="box">
+    <img src="google_play_badge.png" alt="">    
+      </div>
+      
+      <div class="box">
+        <img src="app_store_badge.png" alt="">
+      </div>
+    </div>
+
+    <div class="box column">World</div>
+  </div>
+
+<div class="row">
+
+    <div class="box column">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, aliquam!</p>
+    <img src="google_play_badge.png" alt="">
+    <p>* Rs.99,999/-</p>
+</div>
+    <div class="box column">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, aliquam!<p>
+   <img src="app_store_badge.png" alt="">
+     <p>* Rs.99,999/-</p>
+    
+    </div>
+  </div>
+
+    <div class="box">Footer</div>
+
+</body>
+</html>
